@@ -3,7 +3,7 @@ date: 2016-12-01 03:51
 category: articles
 tags: tech, plt
 
-Ah, C.  The best _lingua franca_ we have...  because we have no other lingua francas.  Linguae franca.  Surgeons general?
+Ah, C.  The best _lingua franca_ we have...  because [we have no other lingua francas](https://faultlore.com/blah/c-isnt-a-language).  Linguae franca.  Surgeons general?
 
 C is fairly old — 44 years, now! — and comes from a time when there were possibly more architectures than programming languages.  It works well for what it is, and what it is is a relatively simple layer of indirection atop assembly.
 
@@ -155,7 +155,7 @@ If you absolutely must have octal (?!) in your language, it's fine to use `0o777
 
 **Based literals:** Ada (`8#777#`), Bash (`8#777`), Erlang (`8#777`), Icon (`8r777`), J (`8b777`), Perl 6 (`:8<777>`), PostScript (`8#777`), Smalltalk (`8r777`).
 
-**Special mention:** BASIC uses `&O` and `&H` prefixes for octal and hex.  bc and Forth allow the base used to interpret literals to be changed on the fly, via `ibase` and `BASE` respectively.  C#, D, expr, Lua, Scala, and Standard ML have no octal literals at all.  Some COBOL extensions use `O#` and `H#`/`X#` prefixes for octal and hex.  Fortran uses the slightly odd `O'777'` syntax.  
+**Special mention:** BASIC uses `&O` and `&H` prefixes for octal and hex.  bc and Forth allow the base used to interpret literals to be changed on the fly, via `ibase` and `BASE` respectively.  C#, D, expr, Lua, Scala, and Standard ML have no octal literals at all.  Some COBOL extensions use `O#` and `H#`/`X#` prefixes for octal and hex.  Fortran uses the slightly odd `O'777'` syntax.
 
 
 ## No power operator

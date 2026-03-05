@@ -12,7 +12,7 @@ The rest has always seemed completely, utterly arbitrary.  Why do we have twelve
 
 A few days ago, some of it finally clicked.  I feel like an idiot for not getting it earlier, but I suppose it doesn't help that everyone explains music using, well, _musical notation_, which doesn't make any sense if you don't know why it's like that in the first place.
 
-Here is what I gathered, from the perspective of someone whose only music class was learning to play four notes on a recorder in second grade.  I stress that I don't know anything about music and this post is terrible.  If you you so much as know how to whistle, please don't read this you will laugh at me.
+Here is what I gathered, from the perspective of someone whose only music class was learning to play four notes on a recorder in second grade.  I stress that I don't know anything about music and this post is terrible.  If you so much as know how to whistle, please don't read this you will laugh at me.
 
 
 <!-- more -->
@@ -80,7 +80,7 @@ The human ear distinguishes pitch based on _ratios_, which is why the halving/do
 
 We need a set of pitches that have the same _ratio_ rather than the same difference.  If we want _n_ pitches, then we need a number that can be multiplied _n_ times to get from _f_ to _2f_.
 
-_f × x × x × x × ... × x = 2f_  
+_f × x × x × x × ... × x = 2f_
 _fxⁿ = 2f_
 _xⁿ = 2_
 _x = ⁿ√2_
@@ -168,16 +168,16 @@ The intervals between successive notes can be written as _wwhwwwh_, where _w_ is
                         I  II  III  IV  V  VI  VII
     0    1.000  = 1:1  |C|  D   E   F   G  |A|  B
     1    1.059         | |      F          | |  C
-    2    1.122  ≈ 9:8  |D|  E       G   A  |B|  
+    2    1.122  ≈ 9:8  |D|  E       G   A  |B|
     3    1.189         | |  F   G          |C|  D
-    4    1.260  ≈ 5:4  |E|          A   B  | |  
+    4    1.260  ≈ 5:4  |E|          A   B  | |
     5    1.335  ≈ 4:3  |F|  G   A       C  |D|  E
     6    1.414         | |          B      | |  F
-    7    1.498  ≈ 3:2  |G|  A   B   C   D  |E|  
+    7    1.498  ≈ 3:2  |G|  A   B   C   D  |E|
     8    1.587         | |      C          |F|  G
-    9    1.682  ≈ 5:3  |A|  B       D   E  | |  
+    9    1.682  ≈ 5:3  |A|  B       D   E  | |
     10   1.782         | |  C   D       F  |G|  A
-    11   1.888  ≈ 17:9 |B|          E      | |  
+    11   1.888  ≈ 17:9 |B|          E      | |
     12   2      = 2:1  |C|  D   E   F   G  |A|  B
 
 I've, er, highlighted two columns.  Column I produces the _major scales_, and column VI produces the _natural minor scales_.  This explains the rest of the interval names: a _minor third_ is the span between the first and third notes in a minor scale, whereas a _major third_ is the span between the first and third notes in a major scale.  The fourth and fifth notes are the same.  (The second notes are the same, too, so I don't know where "minor second" came from.)

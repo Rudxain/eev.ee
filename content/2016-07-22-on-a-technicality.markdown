@@ -39,7 +39,7 @@ After a while, you notice that many of your friends no longer come around.  And 
 
 I've noticed that people really like to write rules that sound objective.  Seems like a good enough idea, right?  Lets everyone know exactly what the line is.
 
-The trick is that human behavior, and especially human language, are very...  squishy.  We gauge each other based on a lot of unspoken context: our prior relationship, how both of us seem to be feeling, whether or not we skipped lunch today.  When the same comment or action can mean radically different things in different circumstances, it's hard to draw a fine distinction between what's acceptable behavior and what's not.
+The trick is that human behavior, and especially human language, are very...  squishy ("fuzzy", if you will, haha).  We gauge each other based on a lot of unspoken context: our prior relationship, how both of us seem to be feeling, whether or not we skipped lunch today.  When the same comment or action can mean radically different things in different circumstances, it's hard to draw a fine distinction between what's acceptable behavior and what's not.
 
 And rules are written in human language, which makes them just as squishy.  Who decides what "swearing" is?  If all caps aren't allowed, how about 90%?  Who decides what's a slur?  What, precisely, constitutes harassment?  These things _sound_ straightforward and concrete, but they can still be nitpicked to death.
 

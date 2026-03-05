@@ -29,7 +29,7 @@ We are off to a poor start.  Framing an unrenewed contract as "losing her job" i
 
 This sounds like a simple misunderstanding which could have been resolved with a single explanatory tweet.  Instead, your spokesperson [referred](https://www.pinknews.co.uk/2018/03/22/jk-rowling-reps-blame-middle-aged-moment-for-liking-tweet-calling-trans-women-men-in-dresses/) to it as a "clumsy and middle-aged moment".  And now you categorize the tweet vaguely as something to research — suggesting to a casual reader that you had merely liked a link to a scholarly article, perhaps — when it was a mundane personal rant which referred to trans women as "men in dresses".
 
-I have a hypothesis about where the toxicity began — right there, when you clicked the heart underneath it.  It's something you know is mean and hurtful to the people it describes, and is _intended_ to be so, and you not only defend it but cloak it in an obligatory 1984 reference.  This is deceptive, mean-spirited, and shameful.
+I have a hypothesis about where the toxicity began — right there, when you clicked the heart underneath it.  It's something you know is mean and hurtful to the people it describes, and is _intended_ to be so, and you not only defend it but cloak it in an obligatory [1984](https://en.wikipedia.org/wiki/Nineteen_Eighty-Four) reference.  This is deceptive, mean-spirited, and shameful.
 
 We are only on paragraph four.
 
